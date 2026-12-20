@@ -1,4 +1,4 @@
-# leila.dev — Portfolio von mir
+# Silvaxs.dev — Portfolio von mir
 
 Persönliches Portfolio von **mir**, IT-Nachwuchskraft aus Marokko — praxisorientiert, technikbegeistert, lernbereit — auf der Suche nach einem **Ausbildungsplatz im IT-Bereich** in Deutschland (Start 2027).
 
@@ -51,7 +51,7 @@ El-Tousy.github.io/
 
 ## Kontakt
 
-📧 [leilaeltousy@gmail.com](mailto:leilaeltousy@gmail.com)
+📧 [Silvaxs@gmail.com](mailto:leilaeltousy@gmail.com)
 💻 [github.com/El-Tousy](https://github.com/El-Tousy)
 
 ---
