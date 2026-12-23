@@ -4,7 +4,7 @@ Persönliches Portfolio von **mir**, IT-Nachwuchskraft aus Marokko — praxisori
 
 🔗 **Live-Website:** [el-tousy.github.io](https://el-tousy.github.io/)
 
-## Über dieses Projekt
+## Über dieses Projekt   
 
 Diese Website stellt meinen Werdegang, meine abgeschlossenen Projekte und meine technischen Fähigkeiten vor. Sie dient als digitale Bewerbungsunterlage für deutsche Unternehmen, die Auszubildende im IT-Bereich suchen.
 
